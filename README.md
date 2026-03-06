@@ -15,13 +15,14 @@ amazone-inspired Full stack Ecommerce application with front end and back end.
 
 Front end
 
+- React js
 - HTML
 - CSS
 - JavaScript
-- react js
-  Back end
-  -node js
-  -express
+
+Back end
+- node js
+- express
 
 ## Screenshots
 
